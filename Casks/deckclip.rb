@@ -1,6 +1,6 @@
 cask "deckclip" do
-  version "1.4.6"
-  sha256 "540d4cc0a655afd411773cb323849d8356fea0cd69d450c837b7ff4ccdb3c4e7"
+  version "1.4.7"
+  sha256 "a86ed9c1177fa246ba8d6e29cb982f3144b770501904efc78bb97ac1c730625b"
 
   url "https://github.com/yuzeguitarist/Deck/releases/download/v#{version}/Deck.dmg",
       verified: "github.com/yuzeguitarist/Deck/"
